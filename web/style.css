@@ -8,8 +8,8 @@ main { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
 
 /* ----------------------------------------------------------------- intro */
 
-.intro { padding: 72px 0 8px; max-width: 680px; }
-.intro h1 { margin: 12px 0 20px; }
+.intro { padding: 48px 0 8px; max-width: 680px; }
+.intro h1 { margin: 0 0 20px; }
 .intro .lead { margin: 0; }
 
 .prompt { margin: 32px 0 0; text-wrap: pretty; }
