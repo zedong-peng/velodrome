@@ -2,9 +2,8 @@
    Only the gallery's own layout and its few extra colors are here. */
 :root { --card: #ffffff; --ink: var(--fg); --ink-2: #3d3d3a; --faint: #a3a29b; --pill: var(--wash); --clay: var(--accent); --radius: 8px; }
 
-/* The gallery is wider than a reading column; the site header and footer line up with it. */
+/* The gallery is wider than a reading column; the site header and footer stay as on every page of the site. */
 main { width: min(1180px, calc(100% - 40px)); margin-inline: auto; }
-.zp-top, .zp-foot { max-width: 1220px; }
 
 /* ----------------------------------------------------------------- intro */
 
